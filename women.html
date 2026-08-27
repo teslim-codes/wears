@@ -1,0 +1,1296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Women | Ecommerce</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="./css/women.css">
+</head>
+
+<body>
+
+    <!-- =====================================
+         TOP BAR
+    ====================================== -->
+
+   
+
+
+    <!-- =====================================
+         WEBSITE CONTAINER
+    ====================================== -->
+
+    <div class="website-container">
+
+
+        <!-- =====================================
+             HEADER
+        ====================================== -->
+
+        <header class="header">
+
+            <div class="logo">
+                KHALI
+            </div>
+
+
+            <!-- Search -->
+
+            <div class="search-box">
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search women's fashion">
+
+                <button type="button">
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                </button>
+
+            </div>
+
+
+            <!-- Desktop Navigation -->
+
+            <nav class="desktop-nav">
+
+                <a href="./index.html">Home</a>
+                <a href="./men.html">MEN</a>
+                <a href="./women.html">WOMEN</a>
+                <a href="./newarrival.html">NEW ARRIVALS</a>
+
+                <a href="collections.html">
+                    Collections
+                </a>
+
+                <a href="sale.html">
+                    Sale
+                </a>
+
+            </nav>
+
+
+            <!-- Header Icons -->
+
+            <div class="header-icons">
+
+                <button
+                    class="icon-btn"
+                    id="wishlistBtn"
+                    type="button">
+
+                    <i class="fa-regular fa-heart"></i>
+
+                </button>
+
+
+                <button
+                    class="icon-btn"
+                    type="button">
+
+                    <i class="fa-regular fa-user"></i>
+
+                </button>
+
+
+                <button
+                    class="icon-btn cart-btn"
+                    id="cartBtn"
+                    type="button">
+
+                    <i class="fa-solid fa-bag-shopping"></i>
+
+                    <span id="cartCount">
+                        0
+                    </span>
+
+                </button>
+
+            </div>
+
+
+            <!-- Mobile Menu Button -->
+
+            <button
+                class="menu-btn"
+                id="menuBtn"
+                type="button">
+
+                <i class="fa-solid fa-bars"></i>
+
+            </button>
+
+        </header>
+
+
+        <!-- =====================================
+             MOBILE NAVIGATION
+        ====================================== -->
+
+        <nav
+            class="mobile-nav"
+            id="mobileNav">
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="men.html">
+                Men
+            </a>
+
+            <a href="women.html" class="active">
+                Women
+            </a>
+
+            <a href="new-arrivals.html">
+                New Arrivals
+            </a>
+
+            <a href="collections.html">
+                Collections
+            </a>
+
+            <a href="sale.html">
+                Sale
+            </a>
+
+        </nav>
+
+
+        <!-- =====================================
+             WOMEN HERO
+        ====================================== -->
+
+        <section class="women-hero">
+
+            <div class="hero-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1800&q=85"
+                    alt="Women's Fashion Collection">
+
+                <div class="hero-overlay"></div>
+
+
+                <div class="hero-content">
+
+                    <span class="small-title">
+                        WOMEN'S COLLECTION
+                    </span>
+
+                    <h1>
+                        Made For<br>
+                        Her
+                    </h1>
+
+                    <p>
+                        Discover contemporary silhouettes,
+                        effortless essentials and statement
+                        pieces created for every occasion.
+                    </p>
+
+                    <a
+                        href="#products"
+                        class="hero-button">
+
+                        SHOP WOMEN
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             CATEGORY SECTION
+        ====================================== -->
+
+        <section class="categories">
+
+            <div class="category-title">
+
+                <span>
+                    WOMEN'S EDIT
+                </span>
+
+                <h2>
+                    Find Your Style
+                </h2>
+
+                <p>
+                    Explore our curated selection of women's fashion.
+                </p>
+
+            </div>
+
+
+            <div class="category-buttons">
+
+                <button
+                    class="category-btn active"
+                    data-filter="all">
+
+                    All
+
+                </button>
+
+
+                <button
+                    class="category-btn"
+                    data-filter="dresses">
+
+                    Dresses
+
+                </button>
+
+
+                <button
+                    class="category-btn"
+                    data-filter="tops">
+
+                    Tops
+
+                </button>
+
+
+                <button
+                    class="category-btn"
+                    data-filter="skirts">
+
+                    Skirts
+
+                </button>
+
+
+                <button
+                    class="category-btn"
+                    data-filter="jackets">
+
+                    Jackets
+
+                </button>
+
+
+                <button
+                    class="category-btn"
+                    data-filter="shoes">
+
+                    Shoes
+
+                </button>
+
+
+                <button
+                    class="category-btn"
+                    data-filter="bags">
+
+                    Bags
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             FEATURED COLLECTION
+        ====================================== -->
+
+        <section class="featured-section">
+
+
+            <!-- Large Card -->
+
+            <div class="featured-card large-feature">
+
+                <img
+                    src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=1200&q=85"
+                    alt="Women's New Collection">
+
+                <div class="featured-overlay"></div>
+
+
+                <div class="featured-content">
+
+                    <span>
+                        SPRING / SUMMER
+                    </span>
+
+                    <h2>
+                        Soft<br>
+                        Statements
+                    </h2>
+
+                    <a href="#products">
+
+                        DISCOVER COLLECTION
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Right Side -->
+
+            <div class="featured-right">
+
+
+                <!-- Card 1 -->
+
+                <div class="featured-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?auto=format&fit=crop&w=900&q=85"
+                        alt="Women's Dresses">
+
+                    <div class="featured-overlay"></div>
+
+
+                    <div class="small-feature-content">
+
+                        <h3>
+                            Dresses
+                        </h3>
+
+                        <a href="#products">
+
+                            Explore
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Card 2 -->
+
+                <div class="featured-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1543076447-215ad9ba6923?auto=format&fit=crop&w=900&q=85"
+                        alt="Women's Street Style">
+
+                    <div class="featured-overlay"></div>
+
+
+                    <div class="small-feature-content">
+
+                        <h3>
+                            Street Edit
+                        </h3>
+
+                        <a href="#products">
+
+                            Explore
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             PRODUCTS
+        ====================================== -->
+
+        <section
+            class="products-section"
+            id="products">
+
+
+            <div class="products-heading">
+
+                <div>
+
+                    <span class="section-label">
+                        SHOP THE COLLECTION
+                    </span>
+
+                    <h2>
+                        Women's Fashion
+                    </h2>
+
+                </div>
+
+
+                <div class="product-count">
+
+                    <span id="productCount">
+                        10
+                    </span>
+
+                    Products
+
+                </div>
+
+            </div>
+
+
+            <div
+                class="products-grid"
+                id="productsGrid">
+
+
+                <!-- PRODUCT 1 -->
+
+                <article
+                    class="product-card"
+                    data-category="dresses"
+                    data-name="Satin Evening Dress">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=900&q=85"
+                            alt="Satin Evening Dress">
+
+
+                        <button
+                            class="wishlist"
+                            type="button">
+
+                            <i class="fa-regular fa-heart"></i>
+
+                        </button>
+
+
+                        <span class="product-tag">
+                            NEW
+                        </span>
+
+
+                        <button
+                            class="quick-add"
+                            type="button">
+
+                            QUICK ADD
+
+                        </button>
+
+                    </div>
+
+
+                    <div class="product-info">
+
+                        <h3>
+                            Satin Evening Dress
+                        </h3>
+
+                        <p class="product-category">
+                            Dresses
+                        </p>
+
+                        <div class="price">
+                            $165
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 2 -->
+
+                <article
+                    class="product-card"
+                    data-category="tops"
+                    data-name="Silk Relaxed Blouse">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1551489186-cf8726f514f8?auto=format&fit=crop&w=900&q=85"
+                            alt="Silk Blouse">
+
+
+                        <button
+                            class="wishlist"
+                            type="button">
+
+                            <i class="fa-regular fa-heart"></i>
+
+                        </button>
+
+
+                        <button
+                            class="quick-add"
+                            type="button">
+
+                            QUICK ADD
+
+                        </button>
+
+                    </div>
+
+
+                    <div class="product-info">
+
+                        <h3>
+                            Silk Relaxed Blouse
+                        </h3>
+
+                        <p class="product-category">
+                            Tops
+                        </p>
+
+                        <div class="price">
+                            $95
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 3 -->
+
+                <article
+                    class="product-card"
+                    data-category="skirts"
+                    data-name="Pleated Midi Skirt">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1583496661160-fb5886a13d27?auto=format&fit=crop&w=900&q=85"
+                            alt="Pleated Midi Skirt">
+
+
+                        <button
+                            class="wishlist"
+                            type="button">
+
+                            <i class="fa-regular fa-heart"></i>
+
+                        </button>
+
+
+                        <span class="product-tag">
+                            TRENDING
+                        </span>
+
+
+                        <button
+                            class="quick-add"
+                            type="button">
+
+                            QUICK ADD
+
+                        </button>
+
+                    </div>
+
+
+                    <div class="product-info">
+
+                        <h3>
+                            Pleated Midi Skirt
+                        </h3>
+
+                        <p class="product-category">
+                            Skirts
+                        </p>
+
+                        <div class="price">
+                            $115
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 4 -->
+
+                <article
+                    class="product-card"
+                    data-category="jackets"
+                    data-name="Cropped Leather Jacket">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=85"
+                            alt="Leather Jacket">
+
+
+                        <button
+                            class="wishlist"
+                            type="button">
+
+                            <i class="fa-regular fa-heart"></i>
+
+                        </button>
+
+
+                        <button
+                            class="quick-add"
+                            type="button">
+
+                            QUICK ADD
+
+                        </button>
+
+                    </div>
+
+
+                    <div class="product-info">
+
+                        <h3>
+                            Cropped Leather Jacket
+                        </h3>
+
+                        <p class="product-category">
+                            Jackets
+                        </p>
+
+                        <div class="price">
+                            $220
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 5 -->
+
+                <article
+                    class="product-card"
+                    data-category="dresses"
+                    data-name="Floral Wrap Dress">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?auto=format&fit=crop&w=900&q=85"
+                            alt="Floral Dress">
+
+
+                        <button
+                            class="wishlist"
+                            type="button">
+
+                            <i class="fa-regular fa-heart"></i>
+
+                        </button>
+
+
+                        <button
+                            class="quick-add"
+                            type="button">
+
+                            QUICK ADD
+
+                        </button>
+
+                    </div>
+
+
+                    <div class="product-info">
+
+                        <h3>
+                            Floral Wrap Dress
+                        </h3>
+
+                        <p class="product-category">
+                            Dresses
+                        </p>
+
+                        <div class="price">
+                            $135
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 6 -->
+
+                <article
+                    class="product-card"
+                    data-category="tops"
+                    data-name="Ribbed Basic Top">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1608234807905-4466023792f5?auto=format&fit=crop&w=900&q=85"
+                            alt="Ribbed Top">
+
+
+                        <button
+                            class="wishlist"
+                            type="button">
+
+                            <i class="fa-regular fa-heart"></i>
+
+                        </button>
+
+
+                        <span class="product-tag">
+                            NEW
+                        </span>
+
+
+                        <button
+                            class="quick-add"
+                            type="button">
+
+                            QUICK ADD
+
+                        </button>
+
+                    </div>
+
+
+                    <div class="product-info">
+
+                        <h3>
+                            Ribbed Basic Top
+                        </h3>
+
+                        <p class="product-category">
+                            Tops
+                        </p>
+
+                        <div class="price">
+                            $55
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 7 -->
+
+                <article
+                    class="product-card"
+                    data-category="shoes"
+                    data-name="Minimal Leather Heels">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=900&q=85"
+                            alt="Leather Heels">
+
+
+                        <button
+                            class="wishlist"
+                            type="button">
+
+                            <i class="fa-regular fa-heart"></i>
+
+                        </button>
+
+
+                        <button
+                            class="quick-add"
+                            type="button">
+
+                            QUICK ADD
+
+                        </button>
+
+                    </div>
+
+
+                    <div class="product-info">
+
+                        <h3>
+                            Minimal Leather Heels
+                        </h3>
+
+                        <p class="product-category">
+                            Shoes
+                        </p>
+
+                        <div class="price">
+                            $145
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 8 -->
+
+                <article
+                    class="product-card"
+                    data-category="bags"
+                    data-name="Structured Shoulder Bag">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=85"
+                            alt="Shoulder Bag">
+
+
+                        <button
+                            class="wishlist"
+                            type="button">
+
+                            <i class="fa-regular fa-heart"></i>
+
+                        </button>
+
+
+                        <span class="product-tag">
+                            BEST SELLER
+                        </span>
+
+
+                        <button
+                            class="quick-add"
+                            type="button">
+
+                            QUICK ADD
+
+                        </button>
+
+                    </div>
+
+
+                    <div class="product-info">
+
+                        <h3>
+                            Structured Shoulder Bag
+                        </h3>
+
+                        <p class="product-category">
+                            Bags
+                        </p>
+
+                        <div class="price">
+                            $180
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 9 -->
+
+                <article
+                    class="product-card"
+                    data-category="skirts"
+                    data-name="Denim Maxi Skirt">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1584370848010-d7fe6bc767ec?auto=format&fit=crop&w=900&q=85"
+                            alt="Denim Skirt">
+
+
+                        <button
+                            class="wishlist"
+                            type="button">
+
+                            <i class="fa-regular fa-heart"></i>
+
+                        </button>
+
+
+                        <button
+                            class="quick-add"
+                            type="button">
+
+                            QUICK ADD
+
+                        </button>
+
+                    </div>
+
+
+                    <div class="product-info">
+
+                        <h3>
+                            Denim Maxi Skirt
+                        </h3>
+
+                        <p class="product-category">
+                            Skirts
+                        </p>
+
+                        <div class="price">
+                            $105
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 10 -->
+
+                <article
+                    class="product-card"
+                    data-category="dresses"
+                    data-name="Minimal Black Dress">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1539008835657-9e8e9680c956?auto=format&fit=crop&w=900&q=85"
+                            alt="Black Dress">
+
+
+                        <button
+                            class="wishlist"
+                            type="button">
+
+                            <i class="fa-regular fa-heart"></i>
+
+                        </button>
+
+
+                        <button
+                            class="quick-add"
+                            type="button">
+
+                            QUICK ADD
+
+                        </button>
+
+                    </div>
+
+
+                    <div class="product-info">
+
+                        <h3>
+                            Minimal Black Dress
+                        </h3>
+
+                        <p class="product-category">
+                            Dresses
+                        </p>
+
+                        <div class="price">
+                            $150
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+
+            <div
+                class="no-products"
+                id="noProducts">
+
+                No products found.
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             PROMOTIONAL BANNER
+        ====================================== -->
+
+        <section class="promo-banner">
+
+
+            <div class="promo-text">
+
+                <span>
+                    HER EVERYDAY EDIT
+                </span>
+
+                <h2>
+                    Dress<br>
+                    Your Way.
+                </h2>
+
+                <p>
+                    From relaxed essentials to statement
+                    pieces, discover styles made for every
+                    version of you.
+                </p>
+
+                <a href="#products">
+
+                    SHOP WOMEN
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+            </div>
+
+
+            <div class="promo-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1485230895905-ec40ba36b9bc?auto=format&fit=crop&w=1200&q=85"
+                    alt="Women's Fashion">
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             SERVICE FEATURES
+        ====================================== -->
+
+        <section class="features">
+
+
+            <div class="feature">
+
+                <i class="fa-solid fa-truck-fast"></i>
+
+                <div>
+
+                    <h4>
+                        Free Shipping
+                    </h4>
+
+                    <p>
+                        On all orders over $100
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="feature">
+
+                <i class="fa-solid fa-arrow-rotate-left"></i>
+
+                <div>
+
+                    <h4>
+                        Easy Returns
+                    </h4>
+
+                    <p>
+                        30 days return policy
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="feature">
+
+                <i class="fa-solid fa-shield-halved"></i>
+
+                <div>
+
+                    <h4>
+                        Secure Payment
+                    </h4>
+
+                    <p>
+                        100% secure checkout
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="feature">
+
+                <i class="fa-solid fa-headset"></i>
+
+                <div>
+
+                    <h4>
+                        24/7 Support
+                    </h4>
+
+                    <p>
+                        Dedicated support
+                    </p>
+
+                </div>
+
+            </div>
+
+
+        </section>
+
+
+        <!-- =====================================
+             FOOTER
+        ====================================== -->
+
+        <footer class="footer">
+
+
+            <div class="footer-brand">
+
+                <h2>
+                    ECOMMERCE
+                </h2>
+
+                <p>
+                    Contemporary clothing designed
+                    for modern living. Discover pieces
+                    that make every day feel effortless.
+                </p>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>
+                    SHOP
+                </h4>
+
+                <a href="men.html">
+                    Men
+                </a>
+
+                <a href="women.html">
+                    Women
+                </a>
+
+                <a href="new-arrivals.html">
+                    New Arrivals
+                </a>
+
+                <a href="sale.html">
+                    Sale
+                </a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>
+                    HELP
+                </h4>
+
+                <a href="#">
+                    Shipping
+                </a>
+
+                <a href="#">
+                    Returns
+                </a>
+
+                <a href="#">
+                    FAQ
+                </a>
+
+                <a href="#">
+                    Contact
+                </a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>
+                    FOLLOW
+                </h4>
+
+                <a href="#">
+                    Instagram
+                </a>
+
+                <a href="#">
+                    Facebook
+                </a>
+
+                <a href="#">
+                    Pinterest
+                </a>
+
+                <a href="#">
+                    TikTok
+                </a>
+
+            </div>
+
+
+        </footer>
+
+
+        <div class="copyright">
+
+            © 2026 Ecommerce. All Rights Reserved.
+
+        </div>
+
+
+    </div>
+
+
+    <!-- =====================================
+         CART NOTIFICATION
+    ====================================== -->
+
+    <div
+        class="cart-notification"
+        id="cartNotification">
+
+        <i class="fa-solid fa-check"></i>
+
+        <span>
+            Product added to cart
+        </span>
+
+    </div>
+
+
+    <script src="./js/women.js" defer></script>
+
+</body>
+</html>

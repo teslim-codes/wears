@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>New Arrivals | Tifee</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+    <link rel="stylesheet" href="./css/newarrival.css">
+</head>
+
+<body>
+
+    <!-- ================= TOP BAR ================= -->
+
+    
+
+    <!-- ================= MAIN WEBSITE ================= -->
+
+    <main class="website">
+
+        <!-- ================= HEADER ================= -->
+
+        <header class="header">
+
+            <div class="header-top">
+
+                <a href="index.html" class="logo">
+                    KHALI
+                </a>
+
+                <nav class="main-nav" id="mainNav">
+
+                    <a href="./index.html">Home</a>
+                    <a href="./men.html">MEN</a>
+                    <a href="./women.html">WOMEN</a>
+                    <a href="./newarrival.html">NEW ARRIVALS</a>
+                    <a href="collections.html">Collections</a>
+                    <a href="sale.html">Sale</a>
+
+                </nav>
+
+                <div class="header-icons">
+
+                    <button class="icon-btn search-btn" id="searchBtn">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </button>
+
+                    <button class="icon-btn" id="wishlistBtn">
+                        <i class="fa-regular fa-heart"></i>
+                        <span class="icon-count" id="wishlistCount">0</span>
+                    </button>
+
+                    <button class="icon-btn">
+                        <i class="fa-regular fa-user"></i>
+                    </button>
+
+                    <button class="icon-btn cart-btn" id="cartBtn">
+                        <i class="fa-solid fa-bag-shopping"></i>
+                        <span class="icon-count" id="cartCount">0</span>
+                    </button>
+
+                    <button class="menu-btn" id="menuBtn">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- SEARCH BOX -->
+
+            <div class="search-container" id="searchContainer">
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search new arrivals..."
+                >
+
+                <button id="closeSearch">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+
+            </div>
+
+        </header>
+
+
+        <!-- ================= HERO ================= -->
+
+        <section class="arrival-hero">
+
+            <div class="hero-content">
+
+                <span class="small-title">
+                    JUST DROPPED
+                </span>
+
+                <h1>
+                    New<br>
+                    Arrivals
+                </h1>
+
+                <p>
+                    Discover the latest styles, fresh silhouettes
+                    and must-have pieces added to our collection.
+                </p>
+
+                <a href="#products" class="hero-button">
+                    SHOP NEW ARRIVALS
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+            <div class="hero-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1200&q=85"
+                    alt="New fashion collection"
+                >
+
+                <div class="hero-label">
+                    <span>01</span>
+                    NEW SEASON
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= INTRO ================= -->
+
+        <section class="intro-section">
+
+            <div>
+                <span class="section-label">
+                    LATEST EDIT
+                </span>
+
+                <h2>
+                    Fresh styles.<br>
+                    New energy.
+                </h2>
+            </div>
+
+            <p>
+                Explore our newest clothing pieces designed for
+                everyday confidence. From relaxed essentials to
+                statement looks, discover what's new this season.
+            </p>
+
+        </section>
+
+
+        <!-- ================= FILTER ================= -->
+
+        <section class="products-section" id="products">
+
+            <div class="products-header">
+
+                <div>
+                    <span class="section-label">
+                        SHOP
+                    </span>
+
+                    <h2>
+                        New Arrivals
+                    </h2>
+                </div>
+
+                <div class="filter-buttons">
+
+                    <button
+                        class="filter active"
+                        data-filter="all"
+                    >
+                        All
+                    </button>
+
+                    <button
+                        class="filter"
+                        data-filter="men"
+                    >
+                        Men
+                    </button>
+
+                    <button
+                        class="filter"
+                        data-filter="women"
+                    >
+                        Women
+                    </button>
+
+                    <button
+                        class="filter"
+                        data-filter="accessories"
+                    >
+                        Accessories
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================= PRODUCT GRID ================= -->
+
+            <div class="product-grid">
+
+
+                <!-- PRODUCT 1 -->
+
+                <article
+                    class="product-card"
+                    data-category="men"
+                    data-name="Relaxed Linen Shirt"
+                >
+
+                    <div class="product-image">
+
+                        <span class="new-badge">
+                            NEW
+                        </span>
+
+                        <button class="wishlist">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+
+                        <img
+                            src="https://images.unsplash.com/photo-1603252110481-7ba873bf42ab?auto=format&fit=crop&w=800&q=80"
+                            alt="Relaxed Linen Shirt"
+                        >
+
+                        <button
+                            class="quick-add"
+                            data-product="Relaxed Linen Shirt"
+                        >
+                            QUICK ADD
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Relaxed Linen Shirt</h3>
+
+                        <p>Men's Collection</p>
+
+                        <strong>$95</strong>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 2 -->
+
+                <article
+                    class="product-card"
+                    data-category="women"
+                    data-name="Minimal Midi Dress"
+                >
+
+                    <div class="product-image">
+
+                        <span class="new-badge">
+                            NEW
+                        </span>
+
+                        <button class="wishlist">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+
+                        <img
+                            src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=800&q=80"
+                            alt="Minimal Midi Dress"
+                        >
+
+                        <button
+                            class="quick-add"
+                            data-product="Minimal Midi Dress"
+                        >
+                            QUICK ADD
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Minimal Midi Dress</h3>
+
+                        <p>Women's Collection</p>
+
+                        <strong>$145</strong>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 3 -->
+
+                <article
+                    class="product-card"
+                    data-category="men"
+                    data-name="Oversized Utility Jacket"
+                >
+
+                    <div class="product-image">
+
+                        <span class="new-badge">
+                            NEW
+                        </span>
+
+                        <button class="wishlist">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+
+                        <img
+                            src="https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?auto=format&fit=crop&w=800&q=80"
+                            alt="Utility Jacket"
+                        >
+
+                        <button
+                            class="quick-add"
+                            data-product="Oversized Utility Jacket"
+                        >
+                            QUICK ADD
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Oversized Utility Jacket</h3>
+
+                        <p>Men's Collection</p>
+
+                        <strong>$180</strong>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 4 -->
+
+                <article
+                    class="product-card"
+                    data-category="women"
+                    data-name="Relaxed Tailored Blazer"
+                >
+
+                    <div class="product-image">
+
+                        <span class="new-badge">
+                            NEW
+                        </span>
+
+                        <button class="wishlist">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+
+                        <img
+                            src="https://images.unsplash.com/photo-1591369822096-ffd140ec948f?auto=format&fit=crop&w=800&q=80"
+                            alt="Tailored Blazer"
+                        >
+
+                        <button
+                            class="quick-add"
+                            data-product="Relaxed Tailored Blazer"
+                        >
+                            QUICK ADD
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Relaxed Tailored Blazer</h3>
+
+                        <p>Women's Collection</p>
+
+                        <strong>$210</strong>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 5 -->
+
+                <article
+                    class="product-card"
+                    data-category="accessories"
+                    data-name="Classic Leather Bag"
+                >
+
+                    <div class="product-image">
+
+                        <span class="new-badge">
+                            NEW
+                        </span>
+
+                        <button class="wishlist">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+
+                        <img
+                            src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=80"
+                            alt="Leather Bag"
+                        >
+
+                        <button
+                            class="quick-add"
+                            data-product="Classic Leather Bag"
+                        >
+                            QUICK ADD
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Classic Leather Bag</h3>
+
+                        <p>Accessories</p>
+
+                        <strong>$160</strong>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 6 -->
+
+                <article
+                    class="product-card"
+                    data-category="men"
+                    data-name="Essential Oversized Tee"
+                >
+
+                    <div class="product-image">
+
+                        <span class="new-badge">
+                            NEW
+                        </span>
+
+                        <button class="wishlist">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+
+                        <img
+                            src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=80"
+                            alt="Oversized T-shirt"
+                        >
+
+                        <button
+                            class="quick-add"
+                            data-product="Essential Oversized Tee"
+                        >
+                            QUICK ADD
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Essential Oversized Tee</h3>
+
+                        <p>Men's Collection</p>
+
+                        <strong>$65</strong>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 7 -->
+
+                <article
+                    class="product-card"
+                    data-category="women"
+                    data-name="Modern Denim Set"
+                >
+
+                    <div class="product-image">
+
+                        <span class="new-badge">
+                            NEW
+                        </span>
+
+                        <button class="wishlist">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+
+                        <img
+                            src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=800&q=80"
+                            alt="Denim Set"
+                        >
+
+                        <button
+                            class="quick-add"
+                            data-product="Modern Denim Set"
+                        >
+                            QUICK ADD
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Modern Denim Set</h3>
+
+                        <p>Women's Collection</p>
+
+                        <strong>$175</strong>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 8 -->
+
+                <article
+                    class="product-card"
+                    data-category="accessories"
+                    data-name="Everyday Sunglasses"
+                >
+
+                    <div class="product-image">
+
+                        <span class="new-badge">
+                            NEW
+                        </span>
+
+                        <button class="wishlist">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+
+                        <img
+                            src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=800&q=80"
+                            alt="Sunglasses"
+                        >
+
+                        <button
+                            class="quick-add"
+                            data-product="Everyday Sunglasses"
+                        >
+                            QUICK ADD
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Everyday Sunglasses</h3>
+
+                        <p>Accessories</p>
+
+                        <strong>$80</strong>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= FEATURE BANNER ================= -->
+
+        <section class="feature-banner">
+
+            <div class="feature-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?auto=format&fit=crop&w=1400&q=85"
+                    alt="New season collection"
+                >
+
+            </div>
+
+            <div class="feature-content">
+
+                <span class="section-label">
+                    THE NEW EDIT
+                </span>
+
+                <h2>
+                    Designed for
+                    what's next.
+                </h2>
+
+                <p>
+                    A refined selection of new-season essentials,
+                    statement pieces and everyday favourites.
+                </p>
+
+                <a href="collections.html">
+                    EXPLORE COLLECTION
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= BENEFITS ================= -->
+
+        <section class="benefits">
+
+            <div class="benefit">
+
+                <i class="fa-solid fa-truck-fast"></i>
+
+                <div>
+                    <h4>Free Shipping</h4>
+                    <p>On orders over $100</p>
+                </div>
+
+            </div>
+
+
+            <div class="benefit">
+
+                <i class="fa-solid fa-rotate-left"></i>
+
+                <div>
+                    <h4>Easy Returns</h4>
+                    <p>30 day return policy</p>
+                </div>
+
+            </div>
+
+
+            <div class="benefit">
+
+                <i class="fa-solid fa-shield-halved"></i>
+
+                <div>
+                    <h4>Secure Payment</h4>
+                    <p>100% secure checkout</p>
+                </div>
+
+            </div>
+
+
+            <div class="benefit">
+
+                <i class="fa-solid fa-headset"></i>
+
+                <div>
+                    <h4>24/7 Support</h4>
+                    <p>Dedicated support</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= NEWSLETTER ================= -->
+
+        <section class="newsletter">
+
+            <div>
+
+                <span class="section-label">
+                    STAY IN THE LOOP
+                </span>
+
+                <h2>
+                    Get first access to
+                    what's new.
+                </h2>
+
+            </div>
+
+            <form id="newsletterForm">
+
+                <input
+                    type="email"
+                    placeholder="Your email address"
+                    required
+                >
+
+                <button type="submit">
+                    SUBSCRIBE
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <!-- ================= FOOTER ================= -->
+
+        <footer class="footer">
+
+            <div class="footer-brand">
+
+                <h2>TIFEE</h2>
+
+                <p>
+                    Contemporary clothing for
+                    modern everyday living.
+                </p>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>SHOP</h4>
+
+                <a href="men.html">Men</a>
+                <a href="women.html">Women</a>
+                <a href="new-arrivals.html">New Arrivals</a>
+                <a href="sale.html">Sale</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>COMPANY</h4>
+
+                <a href="#">About Us</a>
+                <a href="collections.html">Collections</a>
+                <a href="#">Contact</a>
+                <a href="#">Journal</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>FOLLOW</h4>
+
+                <a href="#">Instagram</a>
+                <a href="#">TikTok</a>
+                <a href="#">Pinterest</a>
+                <a href="#">Facebook</a>
+
+            </div>
+
+        </footer>
+
+
+        <div class="copyright">
+
+            <p>
+                © 2026 TIFEE. All Rights Reserved.
+            </p>
+
+            <div>
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- ================= CART SIDEBAR ================= -->
+
+    <aside class="cart-sidebar" id="cartSidebar">
+
+        <div class="cart-header">
+
+            <h3>
+                Your Bag
+            </h3>
+
+            <button id="closeCart">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+        </div>
+
+        <div class="cart-items" id="cartItems">
+
+            <p class="empty-cart">
+                Your bag is currently empty.
+            </p>
+
+        </div>
+
+        <div class="cart-footer">
+
+            <div class="cart-total">
+
+                <span>Total</span>
+                <strong id="cartTotal">$0</strong>
+
+            </div>
+
+            <button class="checkout-btn">
+                CHECKOUT
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <div class="overlay" id="overlay"></div>
+
+
+    <script src="./js/newarrival.js" defer></script>
+
+</body>
+</html>

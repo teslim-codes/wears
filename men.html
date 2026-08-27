@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Men | Ecommerce</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="./css/men.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         TOP BAR
+         
+    ========================== -->
+  
+
+
+    <!-- =========================
+         MAIN WEBSITE
+    ========================== -->
+    <div class="website-container">
+
+        <!-- =========================
+             HEADER
+        ========================== -->
+        <header class="header">
+
+            <div class="logo">
+               KHALI
+            </div>
+
+            <!-- Search -->
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Search">
+                <button>
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+            </div>
+
+            <!-- Desktop Navigation -->
+            <nav class="desktop-nav">
+                <a href="./index.html">Home</a>
+                <a href="./men.html">MEN</a>
+                <a href="./women.html">WOMEN</a>
+                <a href="./newarrival.html">NEW ARRIVALS</a>
+                <a href="collections.html">Collections</a>
+                <a href="sale.html">Sale</a>
+            </nav>
+
+            <!-- Header Icons -->
+            <div class="header-icons">
+
+                <button class="icon-btn" id="wishlistBtn">
+                    <i class="fa-regular fa-heart"></i>
+                </button>
+
+                <button class="icon-btn">
+                    <i class="fa-regular fa-user"></i>
+                </button>
+
+                <button class="icon-btn cart-btn" id="cartBtn">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span id="cartCount">0</span>
+                </button>
+
+            </div>
+
+            <!-- Mobile Menu -->
+            <button class="menu-btn" id="menuBtn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+        </header>
+
+
+        <!-- =========================
+             MOBILE NAVIGATION
+        ========================== -->
+        <nav class="mobile-nav" id="mobileNav">
+
+            <a href="index.html">Home</a>
+            <a href="men.html" class="active">Men</a>
+            <a href="women.html">Women</a>
+            <a href="new-arrivals.html">New Arrivals</a>
+            <a href="collections.html">Collections</a>
+            <a href="sale.html">Sale</a>
+
+        </nav>
+
+
+        <!-- =========================
+             MEN HERO
+        ========================== -->
+        <section class="men-hero">
+
+            <div class="hero-image">
+                <img
+                    src="https://images.unsplash.com/photo-1617127365659-c47fa864d8bc?auto=format&fit=crop&w=1600&q=85"
+                    alt="Men Fashion">
+
+                <div class="hero-overlay"></div>
+
+                <div class="hero-content">
+
+                    <span class="small-title">
+                        MEN'S COLLECTION
+                    </span>
+
+                    <h1>
+                        Modern<br>
+                        Men's Style
+                    </h1>
+
+                    <p>
+                        Discover elevated essentials, relaxed tailoring
+                        and everyday pieces designed for the modern man.
+                    </p>
+
+                    <a href="#products" class="hero-button">
+                        SHOP MEN
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             CATEGORY NAVIGATION
+        ========================== -->
+        <section class="categories">
+
+            <div class="category-title">
+                <h2>Men's Edit</h2>
+                <p>
+                    Explore our latest collection of men's clothing.
+                </p>
+            </div>
+
+            <div class="category-buttons">
+
+                <button class="category-btn active" data-filter="all">
+                    All
+                </button>
+
+                <button class="category-btn" data-filter="shirts">
+                    Shirts
+                </button>
+
+                <button class="category-btn" data-filter="jackets">
+                    Jackets
+                </button>
+
+                <button class="category-btn" data-filter="trousers">
+                    Trousers
+                </button>
+
+                <button class="category-btn" data-filter="hoodies">
+                    Hoodies
+                </button>
+
+                <button class="category-btn" data-filter="shoes">
+                    Shoes
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             FEATURED COLLECTION
+        ========================== -->
+        <section class="featured-section">
+
+            <div class="featured-card large-feature">
+
+                <img
+                    src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1200&q=85"
+                    alt="Summer Collection">
+
+                <div class="featured-overlay"></div>
+
+                <div class="featured-content">
+
+                    <span>NEW SEASON</span>
+
+                    <h2>
+                        Everyday<br>
+                        Essentials
+                    </h2>
+
+                    <a href="#products">
+                        SHOP COLLECTION
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="featured-right">
+
+                <div class="featured-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?auto=format&fit=crop&w=900&q=85"
+                        alt="Men Shirts">
+
+                    <div class="featured-overlay"></div>
+
+                    <div class="small-feature-content">
+                        <h3>Shirts</h3>
+                        <a href="#products">
+                            Explore
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                </div>
+
+
+                <div class="featured-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=85"
+                        alt="Men Jackets">
+
+                    <div class="featured-overlay"></div>
+
+                    <div class="small-feature-content">
+                        <h3>Outerwear</h3>
+                        <a href="#products">
+                            Explore
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             PRODUCTS
+        ========================== -->
+        <section class="products-section" id="products">
+
+            <div class="products-heading">
+
+                <div>
+                    <span class="section-label">SHOP THE EDIT</span>
+                    <h2>Men's Collection</h2>
+                </div>
+
+                <div class="product-count">
+                    <span id="productCount">8</span> Products
+                </div>
+
+            </div>
+
+
+            <div class="products-grid" id="productsGrid">
+
+
+                <!-- PRODUCT 1 -->
+                <article class="product-card"
+                         data-category="shirts"
+                         data-name="Relaxed Cotton Shirt">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=900&q=85"
+                            alt="Relaxed Cotton Shirt">
+
+                        <button class="wishlist">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+
+                        <span class="product-tag">
+                            NEW
+                        </span>
+
+                        <button class="quick-add">
+                            QUICK ADD
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Relaxed Cotton Shirt</h3>
+
+                        <p class="product-category">
+                            Shirts
+                        </p>
+
+                        <div class="price">
+                            $85
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 2 -->
+                <article class="product-card"
+                         data-category="jackets"
+                         data-name="Oversized Denim Jacket">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1495105787522-5334e3ffa0ef?auto=format&fit=crop&w=900&q=85"
+                            alt="Denim Jacket">
+
+                        <button class="wishlist">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+
+                        <button class="quick-add">
+                            QUICK ADD
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Oversized Denim Jacket</h3>
+
+                        <p class="product-category">
+                            Jackets
+                        </p>
+
+                        <div class="price">
+                            $145
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 3 -->
+                <article class="product-card"
+                         data-category="trousers"
+                         data-name="Relaxed Fit Trousers">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=900&q=85"
+                            alt="Relaxed Trousers">
+
+                        <button class="wishlist">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+
+                        <span class="product-tag">
+                            BEST SELLER
+                        </span>
+
+                        <button class="quick-add">
+                            QUICK ADD
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Relaxed Fit Trousers</h3>
+
+                        <p class="product-category">
+                            Trousers
+                        </p>
+
+                        <div class="price">
+                            $110
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 4 -->
+                <article class="product-card"
+                         data-category="hoodies"
+                         data-name="Essential Oversized Hoodie">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85"
+                            alt="Oversized Hoodie">
+
+                        <button class="wishlist">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+
+                        <button class="quick-add">
+                            QUICK ADD
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Essential Oversized Hoodie</h3>
+
+                        <p class="product-category">
+                            Hoodies
+                        </p>
+
+                        <div class="price">
+                            $95
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 5 -->
+                <article class="product-card"
+                         data-category="shirts"
+                         data-name="Premium Linen Shirt">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1603252110481-7ba873bf42ab?auto=format&fit=crop&w=900&q=85"
+                            alt="Linen Shirt">
+
+                        <button class="wishlist">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+
+                        <button class="quick-add">
+                            QUICK ADD
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Premium Linen Shirt</h3>
+
+                        <p class="product-category">
+                            Shirts
+                        </p>
+
+                        <div class="price">
+                            $120
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 6 -->
+                <article class="product-card"
+                         data-category="jackets"
+                         data-name="Minimal Bomber Jacket">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1544022613-e87ca75a784a?auto=format&fit=crop&w=900&q=85"
+                            alt="Bomber Jacket">
+
+                        <button class="wishlist">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+
+                        <span class="product-tag">
+                            NEW
+                        </span>
+
+                        <button class="quick-add">
+                            QUICK ADD
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Minimal Bomber Jacket</h3>
+
+                        <p class="product-category">
+                            Jackets
+                        </p>
+
+                        <div class="price">
+                            $180
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 7 -->
+                <article class="product-card"
+                         data-category="shoes"
+                         data-name="Classic Leather Sneakers">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=85"
+                            alt="Leather Sneakers">
+
+                        <button class="wishlist">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+
+                        <button class="quick-add">
+                            QUICK ADD
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Classic Leather Sneakers</h3>
+
+                        <p class="product-category">
+                            Shoes
+                        </p>
+
+                        <div class="price">
+                            $150
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 8 -->
+                <article class="product-card"
+                         data-category="trousers"
+                         data-name="Straight Leg Pants">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=900&q=85"
+                            alt="Straight Leg Pants">
+
+                        <button class="wishlist">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+
+                        <button class="quick-add">
+                            QUICK ADD
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Straight Leg Pants</h3>
+
+                        <p class="product-category">
+                            Trousers
+                        </p>
+
+                        <div class="price">
+                            $105
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+            <div class="no-products" id="noProducts">
+                No products found.
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             PROMO BANNER
+        ========================== -->
+        <section class="promo-banner">
+
+            <div class="promo-text">
+
+                <span>THE WEEKEND EDIT</span>
+
+                <h2>
+                    Effortless style.<br>
+                    Every day.
+                </h2>
+
+                <p>
+                    Build your wardrobe with timeless pieces
+                    made for everyday living.
+                </p>
+
+                <a href="#products">
+                    SHOP MEN
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+            <div class="promo-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1200&q=85"
+                    alt="Men Fashion">
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             FEATURES
+        ========================== -->
+        <section class="features">
+
+            <div class="feature">
+
+                <i class="fa-solid fa-truck-fast"></i>
+
+                <div>
+                    <h4>Free Shipping</h4>
+                    <p>On all orders over $100</p>
+                </div>
+
+            </div>
+
+
+            <div class="feature">
+
+                <i class="fa-solid fa-arrow-rotate-left"></i>
+
+                <div>
+                    <h4>Easy Returns</h4>
+                    <p>30 days return policy</p>
+                </div>
+
+            </div>
+
+
+            <div class="feature">
+
+                <i class="fa-solid fa-shield-halved"></i>
+
+                <div>
+                    <h4>Secure Payment</h4>
+                    <p>100% secure checkout</p>
+                </div>
+
+            </div>
+
+
+            <div class="feature">
+
+                <i class="fa-solid fa-headset"></i>
+
+                <div>
+                    <h4>24/7 Support</h4>
+                    <p>Dedicated support</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             FOOTER
+        ========================== -->
+        <footer class="footer">
+
+            <div class="footer-brand">
+
+                <h2>ECOMMERCE</h2>
+
+                <p>
+                    Modern clothing for modern living.
+                    Discover pieces designed to become
+                    part of your everyday wardrobe.
+                </p>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>SHOP</h4>
+
+                <a href="men.html">Men</a>
+                <a href="women.html">Women</a>
+                <a href="new-arrivals.html">New Arrivals</a>
+                <a href="sale.html">Sale</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>HELP</h4>
+
+                <a href="#">Shipping</a>
+                <a href="#">Returns</a>
+                <a href="#">FAQ</a>
+                <a href="#">Contact</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>FOLLOW</h4>
+
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">Pinterest</a>
+                <a href="#">TikTok</a>
+
+            </div>
+
+        </footer>
+
+
+        <div class="copyright">
+            © 2026 Ecommerce. All Rights Reserved.
+        </div>
+
+    </div>
+
+
+    <!-- =========================
+         CART NOTIFICATION
+    ========================== -->
+    <div class="cart-notification" id="cartNotification">
+        <i class="fa-solid fa-check"></i>
+        <span>Product added to cart</span>
+    </div>
+
+
+    <script src="./js/men.js" defer></script>
+
+</body>
+</html>
